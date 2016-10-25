@@ -1,0 +1,69 @@
+# HMVFS structure
+
+## Overall structure
+
+This is the on-memory layout of HMVFS.
+
+![](https://github.com/venero/Markdown/raw/master/hmvfs_wiki/p1.png)
+
+We divide NVM into two zones that support random and sequential writes, and they are updated at the granularity of bytes and blocks respectively.
+Each zone is divided into fixed-size segments, which consists of 512 4KB blocks.
+
+There are 3 sections in the random write zone of HMVFS which keeps the auxiliary information of the Stratified File System Tree.
+- __Superblock__ contains the basic information of the file system, such as the total number of segments and blocks.
+- __Block Information Table (BIT)__ keeps information of every block, such as the start and end version number of the block.
+- __Segment Information Table (SIT)__ contains the status information of every segment, it is used for segment allocation and garbage collection.
+
+There are 4 different categories of blocks in the sequential write zone which is the main area of HMVFS: 
+__Checkpoint blocks__, __Node address tree__, __Node blocks__ and __Data blocks__.
+
+These blocks are the tree data of the [__SFST__](#stratified-file-system-tree-sfst), which contains all the files’ metadata and data of a certain version.
+
+In DRAM, we store the cache and journals.
+
+We use SIT journal to absorb writes to the SIT on NVM and flush it back to NVM during snapshot creation.
+
+We use a radix tree to record all the updates to NAT in NAT cache, and use them to form a new branch of SFST during snapshot creation
+
+We use a red-black tree for checkpoint information tree to keep all the information of recently accessed checkpoint blocks.
+It is used for snapshot creation, deletion and garbage collection.
+
+Node and data blocks are used to construct a file. We don’t have cache for node blocks or data blocks, they are updated in NVM in run time by execute in place (XIP) scheme.
+
+## Inode structure
+![](https://github.com/venero/Markdown/raw/master/hmvfs_wiki/p2.png)
+
+We implement a cascade design of file structure, something like that of [F2FS](https://www.usenix.org/conference/fast15/technical-sessions/presentation/lee).
+
+Data blocks contain raw data of files and node blocks include inodes, direct nodes and indirect node blocks, they are the main ingredients to form files. 
+An inode block contains not only the metadata of a file, but also direct pointers and indirect pointers.
+
+The cascade design of file structure can support file size up to 2 Terabyte and is still efficient for small files with inline data function.
+We can add more pointers to expand the maximum file size according to our needs.
+
+## Stratified File System Tree (SFST)
+Four different categories of blocks:
+- Checkpoint layer (red)
+- Node Address Tree (NAT) layer (violet)
+- Node layer (blue)
+- Data layer (green)
+
+![](https://github.com/venero/Markdown/raw/master/hmvfs_wiki/p3.png)
+
+- All blocks from SFST are stored in the main area with log-structured writes
+    - Balance the endurance of NVM media
+- Each SFST represents a valid snapshot of file system
+    - Share overlapped blocks to achieve space-efficiency
+- The metadata of SFST
+    - In auxiliary information zone
+    - Random write updates
+- Segment Information Table (SIT)
+    - Contains the status information of every segment
+- Block Information Table (BIT)
+    - Keeps the information of every block
+    - Update precisely at variable bytes granularity
+- Contains:
+- Start and end version number
+- Block type
+- Node ID
+- Reference count
