@@ -65,11 +65,25 @@ Four different categories of blocks:
     - Random write updates
 - Segment Information Table (SIT)
     - Contains the status information of every segment
-- Block Information Table (BIT)
-    - Keeps the information of every block
-    - Update precisely at variable bytes granularity
+
+# Block Information Table (BIT)
+Solved the "Block sharing problem": the corresponding pointer in the parent block must be updated if a new child block is written in the main area.
+
+- Keeps the information of every block
+- Update precisely at variable bytes granularity
 - Contains:
     - Start and end version number
     - Block type
     - Node ID
     - Reference count
+
+Node ID and block type
+|Type of the block|Type of the parent|Node ID|
+|:--:|:--:|:--:|
+|Checkpoint|N/A|N/A|
+|NAT internal|NAT internal|Index code in NAT|
+|NAT leaf|NAT internal|Index code in NAT|
+|Inode|NAT leaf|Node ID|
+|Indirect|NAT leaf|Node ID|
+|Direct|NAT leaf|Node ID|
+|Data|Inode or direct|Node ID of parent node|
