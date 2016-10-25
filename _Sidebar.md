@@ -4,6 +4,8 @@
 
 - [Configure](https://github.com/venero/hmfs/wiki/Configure)
 
+- [Definitions](https://github.com/venero/hmfs/wiki/Definitions)
+
 # Features
 
 - Multi-versioning
