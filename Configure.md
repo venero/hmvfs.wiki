@@ -1,5 +1,12 @@
 # Configure
 
+## Kernel version
+Linux 3.11.0 is the first choice ~~since [PMFS](https://github.com/linux-pmfs/pmfs) is build on this verion~~.
+
+There will be changes in code required for mounting HMVFS in other versions of Linux kernel.
+
+For example, in Linux 3.10, a symbolic link function is not supported.
+
 ## How to mount HMVFS
 1. Add `memmap=2G\$40M` to the kernel boot parameters, 2G & 40M represents reserved size and start address respectively.
 
