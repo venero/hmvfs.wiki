@@ -1,4 +1,4 @@
-# HMVFS structure
+# HMVFS Structure
 
 ## Overall structure
 
