@@ -1,4 +1,10 @@
-# HMVFS Structure
+# Structure
+
+Most of the structures are defined at 
+[`hmfs.h`](https://github.com/venero/hmfs/blob/venero/fs/hmfs/hmfs.h)
+(DRAM structures) and 
+[`hmfs_fs.h`](https://github.com/venero/hmfs/blob/venero/fs/hmfs/hmfs_fs.h)
+(NVM structures).
 
 ## Overall structure
 
@@ -63,7 +69,7 @@ Four different categories of blocks:
     - Keeps the information of every block
     - Update precisely at variable bytes granularity
 - Contains:
-- Start and end version number
-- Block type
-- Node ID
-- Reference count
+    - Start and end version number
+    - Block type
+    - Node ID
+    - Reference count
