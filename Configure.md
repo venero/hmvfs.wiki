@@ -1,7 +1,7 @@
 # Configure
 
 ## Kernel version
-Linux 3.11.0 is the first choice ~~since [PMFS](https://github.com/linux-pmfs/pmfs) is built on this verion~~.
+Linux 3.11.0 is the first choice ~~since [PMFS](https://github.com/linux-pmfs/pmfs) is built on this version~~.
 
 There will be changes in code required for mounting HMVFS in other versions of Linux kernel.
 
