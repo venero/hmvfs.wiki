@@ -1,5 +1,38 @@
 # Welcome to the HMVFS wiki!
 
 ## What is HMVFS?
-HMFS is a log-structured versioning in-memory file 
+HMVFS (Hybrid Memory Versioning File System) is a log-structured versioning in-memory file 
 system based on the hybrid memory of DRAM and NVM.
+
+## Design goals
+- Strong consistency
+    - A Stratified File System Tree (SFST) represents the snapshot of whole file system
+    - Atomic snapshotting is ensured
+- Fast recovery
+    - Almost no redo or undo overhead in recovery
+- High performance
+    - Utilize the byte-addressability of NVM to update the tree metadata at the granularity of bytes
+    - Log-structured updates to files balance the endurance of NVM
+    - Avoid write amplification
+- User friendly
+    - Snapshots are created automatically and transparently
+
+## Features
+- HMVFS is an NVM-friendly log-structured versioning file system
+- Space-efficient file system snapshotting
+- HMVFS decouples tree metadata from tree data
+- High performance and consistency guarantee
+- POSIX compliant
+
+## Papers
+__HMVFS: A Hybrid Memory Versioning File System__ [(PDF version)](http://storageconference.us/2016/Papers/HMVFS.pdf)
+
+_Shengan Zheng, Linpeng Huang, Hao Liu, Linzhu Wu, Jin Zha_
+
+Published in MSST 2016
+
+__A Consistency Mechanism for NVM-Based in-Memory File Systems__ [(PDF version)](http://dl.acm.org/citation.cfm?id=2903160)
+
+_Jin Zha, Linpeng Huang, Sheng-An Zheng, Linzhu Wu and Hao Liu_
+
+Published in CF 2016
