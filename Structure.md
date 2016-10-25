@@ -78,6 +78,7 @@ Solved the "Block sharing problem": the corresponding pointer in the parent bloc
     - Reference count
 
 Node ID and block type
+
 |Type of the block|Type of the parent|Node ID|
 |:--:|:--:|:--:|
 |Checkpoint|N/A|N/A|
