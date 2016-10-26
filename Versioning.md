@@ -1,7 +1,7 @@
 # Versioning
 
 ## Why versioning
-No modification to any applications but still wish to achieve failure-consistency.
+An easy way for any application to achieve failure-consistency without modification.
 
 ## Snapshot creation
 - Flush dirty NAT entries from DRAM to form a new Node Address Tree
