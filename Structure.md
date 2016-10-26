@@ -17,8 +17,8 @@ Each zone is divided into fixed-size segments, which consists of 512 4KB blocks.
 
 There are 3 sections in the random write zone of HMVFS which keeps the auxiliary information of the Stratified File System Tree.
 - __Superblock__ contains the basic information of the file system, such as the total number of segments and blocks.
-- __Block Information Table (BIT)__ keeps information of every block, such as the start and end version number of the block.
-- __Segment Information Table (SIT)__ contains the status information of every segment, it is used for segment allocation and garbage collection.
+- [__Block Information Table (BIT)__](#block-information-table-bit) keeps information of every block, such as the start and end version number of the block.
+- [__Segment Information Table (SIT)__](#segment-information-table-sit) contains the status information of every segment, it is used for segment allocation and garbage collection.
 
 There are 4 different categories of blocks in the sequential write zone which is the main area of HMVFS: 
 __Checkpoint blocks__, __Node address tree__, __Node blocks__ and __Data blocks__.
@@ -61,10 +61,20 @@ Four different categories of blocks:
 - Each SFST represents a valid snapshot of file system
     - Share overlapped blocks to achieve space-efficiency
 - The metadata of SFST
-    - In auxiliary information zone
+    - In auxiliary information zone ( [BIT](#block-information-table-bit) and [SIT](#segment-information-table-sit) )
     - Random write updates
-- Segment Information Table (SIT)
-    - Contains the status information of every segment
+
+# Segment Information Table (SIT)
+- Contains the status information of every segment
+
+```
+struct hmfs_sit_entry {
+	__le32 mtime;	/* segment age for cleaning */
+	__le16 vblocks;	/* reference above */
+	u8 type;        /* segment type */
+	u8 waste;
+}
+```
 
 # Block Information Table (BIT)
 Solved the "Block sharing problem": the corresponding pointer in the parent block must be updated if a new child block is written in the main area.
@@ -76,6 +86,16 @@ Solved the "Block sharing problem": the corresponding pointer in the parent bloc
     - Block type
     - Node ID
     - Reference count
+
+```
+struct hmfs_summary {
+	__le32 nid;	
+	__le32 start_version;   /* start version number */
+	__le16 ofs_in_node;	/* offset in parent node */
+	__le16 bt;		/* valid bit and type */
+	__le32 waste;
+}
+```
 
 Node ID and block type
 
