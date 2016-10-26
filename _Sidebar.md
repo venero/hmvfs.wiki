@@ -8,7 +8,7 @@
 
 # Features
 
-- [versioning](https://github.com/venero/hmfs/wiki/Versioning)
+- [Versioning](https://github.com/venero/hmfs/wiki/Versioning)
 
 - WARP
 
