@@ -31,3 +31,12 @@ Most of the code of HMVFS are located in [`/fs/hmfs`](https://github.com/venero/
 - modify (`__le64 i_mtime`): contents of file change
 - change (`__le64 i_ctime`): status of file change, such as ino, i_size, etc
 
+## Definition of garbage
+There is a ground rule in our implementation:
+
+> Whether a block is free is determined by the corresponding bit in the bitmap of [SIT](https://github.com/venero/hmfs/wiki/Structure#segment-information-table-sit), no matter what [BIT](https://github.com/venero/hmfs/wiki/Structure#block-information-table-bit) or the block itself contains.
+
+Garbage in GC is for the block which was once valid in at least one version, but these versions are deleted now. 
+
+For instance:
+For HMFS with 10 versions (1-10), block B is valid in version (2-4). Assume we delete versions with a sequence of 2, 3, 4. When version 2, 3 is deleted, the count in BIT decreased from 3 to 2 to 1. When version 4 is deleted, block B is now unlinkable from any VB-Tree (since count has been decreased to 0), this triggers two updates in SIT (actually SIT journal in DRAM): clear this bit in the bitmap and update total valid block count of this segment. The “clear-after-set” operation here will transform block B into garbage, which is an unlinkable and unfreed block.
