@@ -6,10 +6,10 @@ system based on the hybrid memory of DRAM and NVM.
 
 ## Design goals
 - Strong consistency
-    - A Stratified File System Tree (SFST) represents the snapshot of whole file system
+    - A [Stratified File System Tree (SFST)](https://github.com/venero/hmfs/wiki/Structure#stratified-file-system-tree-sfst) represents the snapshot of whole file system
     - Atomic snapshotting is ensured
 - Fast recovery
-    - Almost no redo or undo overhead in recovery
+    - Almost no redo or undo overhead in [recovery](https://github.com/venero/hmfs/wiki/Versioning#crash-recovery)
 - High performance
     - Utilize the byte-addressability of NVM to update the tree metadata at the granularity of bytes
     - Log-structured updates to files balance the endurance of NVM
@@ -18,9 +18,9 @@ system based on the hybrid memory of DRAM and NVM.
     - Snapshots are created automatically and transparently
 
 ## Features
-- HMVFS is an NVM-friendly log-structured versioning file system
+- NVM-friendly
 - Space-efficient file system snapshotting
-- HMVFS decouples tree metadata from tree data
+- Decouples tree metadata from tree data
 - High performance and consistency guarantee
 - POSIX compliant
 
