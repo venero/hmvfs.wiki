@@ -42,6 +42,16 @@ the write scheme of frequent writes to the same position.
 With DRAM-cached writes, we will cache the writes in DRAM, and only flush
 back to NVM when `sync`.
 
+#### Double tree structure
+
+From `node_manager_info` we have `struct radix_tree_root wp_inode_root` (__`radix tree`__)
+
+- Organize inodes, also efficient at flushing dirty inode entries.
+
+Each inode has several DRAM-cached data pages at `struct rb_root rr` (__`red black tree`__)
+
+- Organize data blocks, provide robust search and insert overhead.
+
 ## Read acceleration
 
 > __read with layers of indirection__ vs. __`mmap`ed read__
