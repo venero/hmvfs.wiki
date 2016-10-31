@@ -22,6 +22,8 @@ Current block sizes: range from 4KB to 128MB.
 
 ### Precise write
 
+*This will a general improvement for HMVFS2.0 instead of __Prediction__.*
+
 > __Write whole page__ vs. __write one byte__, the amount of write of a random access file.
 
 Classify write pattern to `precise` or `normal`.
