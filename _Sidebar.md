@@ -21,3 +21,5 @@
 - [Hardware support](https://github.com/venero/hmfs/wiki/Configure#nvm-support)
 
 - [Limitations](https://github.com/venero/hmfs/wiki/Structure#maximum-node-number)
+
+- [Benchmark](https://github.com/venero/hmfs/wiki/Benchmark)
