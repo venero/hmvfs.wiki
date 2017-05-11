@@ -1,4 +1,4 @@
-# Benchmark
+# Evaluation
 We use [filebench](https://github.com/filebench/filebench) as our first benchmark
 ## Filebench
 1. Pre-install
@@ -35,6 +35,41 @@ benchdir="/home/venero/benchdir"
 mkdir -p ${benchdir}
 ```
 ## PMFS
+
+The source code of PMFS is at github. 
+([https://github.com/linux-pmfs/pmfs](https://github.com/linux-pmfs/pmfs))
+
+To download the source code:
+
+```
+git clone https://github.com/linux-pmfs/pmfs.git
+```
+
+To compile the kernel:
+```
+make menuconfig
+```
+Enter `File systems` -> `Miscellaneous filesystems` -> `Persistent and Protected PM file system support`
+
+Select all entries it provides
+
+Then
+```
+make
+make modules_install
+make install
+```
+
+To mount PMFS:
+```
+mkdir -p ${benchdir}/mnt-pmfs
+sudo mount -t pmfs -o physaddr=0x100000000,init=2G none ${benchdir}/mnt-pmfs
+df -ahT | grep ${benchdir}
+```
+To unmount PMFS:
+```
+sudo umount ${benchdir}/mnt-pmfs
+```
 
 ## EXT4
 
