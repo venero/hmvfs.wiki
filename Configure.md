@@ -18,7 +18,19 @@ In system's startup, we use `ioremap_nocache`(a function provided by Linux kerne
 ## How to mount HMVFS
 1. Add `memmap=2G\$4G` to the kernel boot parameters, 2G & 4G represents reserved size and start address respectively.
 
-2. Use command like `sudo mount -t hmfs -o physaddr=0x100000000,init=2G,gid=1000,uid=1000 none ~/mnt-hmfs` to mount HMVFS.
+2. Use command like 
+```
+sudo mount -t hmfs -o physaddr=0x100000000,init=2G,gid=1000,uid=1000 none ~/mnt-hmfs
+```
+to mount HMVFS.
+
+## How to find usable in-memory address space
+
+Check the beginning of `dmesg` for:
+```
+[    0.000000] e820: BIOS-provided physical RAM map:
+```
+Lookup space in `usable` to map, not `reserved`
 
 ## Arguments of grub for starting kernel
 Adding 'memmap=2G$4G' to the kernel boot parameters will reserve 2G of memory, starting at 4G. (You may have to escape the $ so it isn't interpreted by GRUB 2, if you use that as your boot loader.)
