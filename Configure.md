@@ -17,6 +17,8 @@ In system's startup, we use `ioremap_nocache`(a function provided by Linux kerne
 
 ## How to mount HMVFS
 1. Add `memmap=2G\$4G` to the kernel boot parameters, 2G & 4G represents reserved size and start address respectively.
+It is highly recommended to configure [Ramdisk](https://github.com/venero/hmfs/wiki/Evaluation#setup-through-make-install)
+simultaneously.
 
 2. Use command like 
 ```
