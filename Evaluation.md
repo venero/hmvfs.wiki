@@ -23,7 +23,7 @@ Type `filebench` in **Terminal**
 
 Currently, we use several file system bellow as the comparisons to HMFS.
 
-[PMFS](#pmfs), [EXT4](#ext4), [BTRFS](#btrfs), [NILFS2](#nilfs2)
+[PMFS](#pmfs), [EXT4](#ext4), [BTRFS](#btrfs), [NILFS2](#nilfs2), [NOVA](#nova)
 
 [Ramdisk](#ramdisk) is used to run the traditional disk-based file systems.
 
@@ -136,6 +136,10 @@ To unmount NILFS2:
 ```
 sudo umount ${benchdir}/mnt-nilfs2
 ```
+
+## NOVA
+
+Follow the instructions on [https://github.com/NVSL/NOVA](https://github.com/NVSL/NOVA) with Linux 4.3 or above.
 
 ## Ramdisk
 
