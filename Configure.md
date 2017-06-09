@@ -49,3 +49,15 @@ to
 /lib/modules/`uname -r`/build/include/uapi/linux/magic.h
 ```
 
+## Regarding `include/linux/compiler-gcc.h:103:30: fatal error: linux/compiler-gcc5.h: No such file or directory`
+
+It happens when mounting HMFS on Centos servers with high version.
+
+Please copy
+```
+/usr/src/kernels/`uname -r`/include/linux/compiler-gcc4.h
+```
+to
+```
+hmfs/include/linux/compiler-gcc5.h
+```
