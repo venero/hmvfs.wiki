@@ -2,6 +2,8 @@
 WARP (Write And Read Prediction) is a new feature of HMVFS to exploit 
 the different characteristics of DRAM and NVM for quicker access to files.
 
+~~WARP field stabilized!~~
+
 Components:
 - [Write acceleration](#write-acceleration)
     - [Block size](#block-size)
