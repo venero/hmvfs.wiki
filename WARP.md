@@ -4,6 +4,8 @@ the different characteristics of DRAM and NVM for quicker access to files.
 
 ~~WARP field stabilized!~~
 
+**This page will be updated with the latest design once my paper is accepted.**
+
 Components:
 - [Write acceleration](#write-acceleration)
     - [Block size](#block-size)
