@@ -32,7 +32,7 @@ Therefore, **this repository will remain private until the project conclusion co
 - POSIX compliant
 
 ## Papers
-__HMVFS: A Hybrid Memory Versioning File System__ [(PDF version)](http://storageconference.us/2016/Papers/HMVFS.pdf)
+__HMVFS: A Hybrid Memory Versioning File System__ [(PDF version)](http://ieeexplore.ieee.org/document/7897079/)
 
 _Shengan Zheng, Linpeng Huang, Hao Liu, Linzhu Wu, Jin Zha_
 
