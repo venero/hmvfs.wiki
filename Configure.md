@@ -39,7 +39,7 @@ Adding 'memmap=2G$4G' to the kernel boot parameters will reserve 2G of memory, s
 
 Checkout [how to configure PMFS](https://github.com/linux-pmfs/pmfs#configuring-pmfs) for further information.
 
-## Common errors and how to solve them
+## Dealing with errors
 
 ### Regarding `error: ‘HMFS_SUPER_MAGIC’ undeclared`
 Please add 
