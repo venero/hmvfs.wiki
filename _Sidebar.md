@@ -8,13 +8,19 @@
 
 # Features
 
-- [Versioning](https://github.com/venero/hmfs/wiki/Versioning)
+- [Versioning file](https://github.com/venero/hmfs/wiki/Versioning)
+
+- Versioning `mmap`
 
 - [WARP](https://github.com/venero/hmfs/wiki/WARP)
 
 # Q&A
 
+- [How to study](https://github.com/venero/hmfs/wiki/Study)
+
 - [How to mount](https://github.com/venero/hmfs/wiki/Configure#how-to-mount-hmvfs)
+
+- [Dealing with errors](https://github.com/venero/hmfs/wiki/Configure#dealing-with-errors)
 
 - [Kernel version](https://github.com/venero/hmfs/wiki/Configure#kernel-version)
 
