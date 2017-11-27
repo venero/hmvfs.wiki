@@ -43,3 +43,15 @@ __A Consistency Mechanism for NVM-Based in-Memory File Systems__ [(PDF version)]
 _Jin Zha, Linpeng Huang, Sheng-An Zheng, Linzhu Wu and Hao Liu_
 
 Published in CF 2016
+
+__HMVFS: A Versioning File System on DRAM/NVM Hybrid Memory__ [(PDF version)](https://www.sciencedirect.com/science/article/pii/S074373151730299X)
+
+_Shengan Zheng, Hao Liu, Linpeng Huang, Yanyan Shen and Yanmin Zhu_
+
+Published in JPDC 2017
+
+__Adaptive Prefetching for Accelerating Read and Write in NVM-Based File Systems__ [(PDF version)]()
+
+_Shengan Zheng, Hong Mei, Linpeng Huang, Yanyan Shen and Yanmin Zhu_
+
+Published in ICCD 2017
