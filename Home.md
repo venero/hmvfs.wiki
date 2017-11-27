@@ -40,7 +40,7 @@ Published in MSST 2016
 
 __A Consistency Mechanism for NVM-Based in-Memory File Systems__ [(PDF version)](http://dl.acm.org/citation.cfm?id=2903160)
 
-_Jin Zha, Linpeng Huang, Sheng-An Zheng, Linzhu Wu and Hao Liu_
+_Jin Zha, Linpeng Huang, Shengan Zheng, Linzhu Wu and Hao Liu_
 
 Published in CF 2016
 
