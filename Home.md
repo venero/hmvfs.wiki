@@ -44,14 +44,21 @@ _Jin Zha, Linpeng Huang, Shengan Zheng, Linzhu Wu and Hao Liu_
 
 Published in CF 2016
 
+__A Survey to Structure of Directories in File System__ [(PDF version)](https://link.springer.com/chapter/10.1007/978-981-10-3770-2_9)
+
+_Linzhu Wu and Linpeng Huang_
+
+Published in ICCCCS 2016
+
 __HMVFS: A Versioning File System on DRAM/NVM Hybrid Memory__ [(PDF version)](https://www.sciencedirect.com/science/article/pii/S074373151730299X)
 
 _Shengan Zheng, Hao Liu, Linpeng Huang, Yanyan Shen and Yanmin Zhu_
 
 Published in JPDC 2017
 
-__Adaptive Prefetching for Accelerating Read and Write in NVM-Based File Systems__ [(PDF version)]()
+__Adaptive Prefetching for Accelerating Read and Write in NVM-Based File Systems__ [(PDF version)](http://ieeexplore.ieee.org/document/8119190/)
 
 _Shengan Zheng, Hong Mei, Linpeng Huang, Yanyan Shen and Yanmin Zhu_
 
 Published in ICCD 2017
+
