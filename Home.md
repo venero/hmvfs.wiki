@@ -9,7 +9,9 @@ HMVFS is a part of the on-going 863-project of in-memory computing.
 
 Many papers, patents and software copyrights are related to it.
 
-Therefore, **this repository will remain private until the project conclusion completes**.
+~~Therefore, **this repository will remain private until the project conclusion completes**.~~
+
+This repository is **public** now.
 
 ## Design goals
 - Strong consistency
