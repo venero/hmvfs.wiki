@@ -64,3 +64,8 @@ _Shengan Zheng, Hong Mei, Linpeng Huang, Yanyan Shen and Yanmin Zhu_
 
 Published in ICCD 2017
 
+__A DAX-enabled mmap mechanism for log-structured in-memory file systems__ [(PDF version)](http://ieeexplore.ieee.org/abstract/document/8280456/)
+
+_Zhixiang Mao, Shengan Zheng, Linpeng Huang and Yanyan Shen_
+
+Published in IPCCC 2017
