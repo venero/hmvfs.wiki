@@ -73,3 +73,9 @@ __A DAX-enabled mmap mechanism for log-structured in-memory file systems__ [(PDF
 _Zhixiang Mao, Shengan Zheng, Linpeng Huang and Yanyan Shen_
 
 Published in IPCCC 2017
+
+__HMFS: A hybrid in-memory file system with version consistency__ [(PDF version)](https://www.sciencedirect.com/science/article/pii/S0743731518300662)
+
+_Hao Liu, Linpeng Huang, Yanmin Zhu, Shengan Zheng, Yanyan Shen_
+
+Published in JPDC 2018
