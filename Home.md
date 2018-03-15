@@ -4,6 +4,10 @@
 HMVFS (Hybrid Memory Versioning File System) is a log-structured versioning in-memory file 
 system based on the hybrid memory of DRAM and NVM.
 
+## For the integration of the 863-project
+
+I recommend using [release 0.5](https://github.com/venero/hmfs/releases/tag/v0.5) as the final version of HMFS.
+
 ## Why private repository?
 HMVFS is a part of the on-going 863-project of in-memory computing. 
 
