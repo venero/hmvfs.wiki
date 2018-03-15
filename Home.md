@@ -76,6 +76,6 @@ Published in IPCCC 2017
 
 __HMFS: A hybrid in-memory file system with version consistency__ [(PDF version)](https://www.sciencedirect.com/science/article/pii/S0743731518300662)
 
-_Hao Liu, Linpeng Huang, Yanmin Zhu, Shengan Zheng, Yanyan Shen_
+_Hao Liu, Linpeng Huang, Yanmin Zhu, Shengan Zheng and Yanyan Shen_
 
 Published in JPDC 2018
