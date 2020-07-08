@@ -54,6 +54,8 @@ Read the following two papers:
 
 [持久性内存：从系统软件的角度](https://dl.ccf.org.cn/institude/institudeDetail?id=4237818644973568)
 
+[面向非易失内存的高效能数据组织模式](https://dl.ccf.org.cn/institude/institudeDetail?id=4237814046590976)
+
 [面向持久性内存的存储系统设计与优化](https://dl.ccf.org.cn/institude/institudeDetail?id=4237823525095424)
 
 _A CCF account may be required._
@@ -86,6 +88,8 @@ _Estimated Reading Time: 4 weeks_
 Read the following paper:
 
 [分布式共享内存与内存计算](https://dl.ccf.org.cn/institude/institudeDetail?id=4237829170382848)
+
+[基于RDMA的分布式存储系统研究综述](https://dl.ccf.org.cn/journal/queryArticleById?id=4526110874503168)
 
 _A CCF account may be required._
 
