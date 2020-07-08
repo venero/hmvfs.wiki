@@ -62,7 +62,7 @@ _A CCF account may be required._
 
 Goal: Be able to explain the basic concept of persistent memory based file systems
 
-_Estimated Reading Time: 2 days_
+_Estimated Reading Time: 4 days_
 
 ## Persistent memory based file systems
 Read the following papers on persistent memory based file systems
@@ -95,7 +95,7 @@ _A CCF account may be required._
 
 Goal: Be able to explain the basic concept of distributed persistent memory based file systems
 
-_Estimated Reading Time: 1 day_
+_Estimated Reading Time: 2 days_
 
 ## Distributed persistent memory based file systems
 
