@@ -65,6 +65,13 @@ Goal: Be able to explain the basic concept of persistent memory based file syste
 _Estimated Reading Time: 4 days_
 
 ## Persistent memory based file systems
+
+Persistent memory systems:
+[NV-Heaps](https://dl.acm.org/doi/10.1145/1950365.1950380),
+[Mnemosyne](https://dl.acm.org/doi/abs/10.1145/1961295.1950379),
+[Heapo](https://dl.acm.org/doi/abs/10.1145/2629619),
+[Mojim](https://dl.acm.org/doi/abs/10.1145/2694344.2694370)
+
 Read the following papers on persistent memory based file systems
 
 Traditional in-memory file systems: 
