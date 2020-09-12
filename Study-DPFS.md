@@ -64,25 +64,51 @@ Goal: Be able to explain the basic concept of persistent memory based file syste
 
 _Estimated Reading Time: 4 days_
 
-## Persistent memory based file systems
+## Persistent memory systems
 
-Persistent memory systems:
-[NV-Heaps](https://dl.acm.org/doi/10.1145/1950365.1950380),
-[Mnemosyne](https://dl.acm.org/doi/abs/10.1145/1961295.1950379),
-[Heapo](https://dl.acm.org/doi/abs/10.1145/2629619),
-[Mojim](https://dl.acm.org/doi/abs/10.1145/2694344.2694370)
+Read the following papers on persistent memory systems
+
+|Name|Publication|Year|
+|:--:|:--:|:--:|
+|[NV-Heaps](https://dl.acm.org/doi/10.1145/1950365.1950380)|ASPLOS|2011|
+|[Mnemosyne](https://dl.acm.org/doi/abs/10.1145/1961295.1950379)|ASPLOS|2011|
+|[Heapo](https://dl.acm.org/doi/abs/10.1145/2629619)|TOS|2014|
+|[Mojim](https://dl.acm.org/doi/abs/10.1145/2694344.2694370)|ASPLOS|2015|
+
+Read the following papers on persistent memory trees
+
+|Name|Publication|Year|
+|:--:|:--:|:--:|
+|[CDDS](https://www.usenix.org/conference/fast11/consistent-and-durable-data-structures-non-volatile-byte-addressable-memory)|FAST|2011|
+|[NV-Tree](https://www.usenix.org/conference/fast15/technical-sessions/presentation/yang)|FAST|2015|
+|[wB+-Tree](http://dl.acm.org/doi/10.14778/2752939.2752947)|VLDB|2015|
+|[WORT](https://www.usenix.org/conference/fast17/technical-sessions/presentation/lee)|FAST|2017|
+|[FAST&FAIR](https://www.usenix.org/conference/fast18/presentation/hwang)|FAST|2018|
+
+_Some of these papers come with online video or slides that can help you comprehend their ideas. I strongly advise you to google each paper's title because they will definitely make your life easier._
+
+Goal: Understand their ideas, contributions, and design.
+
+_Estimated Reading Time: 5 weeks_
+
+## Persistent memory based file systems
 
 Read the following papers on persistent memory based file systems
 
-Traditional in-memory file systems: 
-[PMFS](http://dl.acm.org/citation.cfm?id=2592814),
-[BPFS](http://dl.acm.org/citation.cfm?id=1629589),
-[SCMFS](http://dl.acm.org/citation.cfm?id=2063436).
+Traditional in-memory file systems:
 
-Modern in-memory file systems: 
-[NOVA](https://www.usenix.org/system/files/conference/fast16/fast16-papers-xu.pdf),
-[HiNFS](http://dl.acm.org/citation.cfm?id=2901324),
-[SIMFS](http://ieeexplore.ieee.org/abstract/document/7377090/).
+|Name|Publication|Year|
+|:--:|:--:|:--:|
+|[PMFS](http://dl.acm.org/citation.cfm?id=2592814)|Eurosys|2014|
+|[BPFS](http://dl.acm.org/citation.cfm?id=1629589)|SOSP|2009|
+|[SCMFS](http://dl.acm.org/citation.cfm?id=2063436)|SC|2011|
+
+Modern in-memory file systems:
+|Name|Publication|Year|
+|:--:|:--:|:--:|
+|[NOVA](https://www.usenix.org/system/files/conference/fast16/fast16-papers-xu.pdf)|FAST|2016|,
+|[HiNFS](http://dl.acm.org/citation.cfm?id=2901324)|Eurosys|2016|
+|[SIMFS](http://ieeexplore.ieee.org/abstract/document/7377090/)|TOC|2016|
 
 _Some of these papers come with online video or slides that can help you comprehend their ideas. I strongly advise you to google each paper's title because they will definitely make your life easier._
 
