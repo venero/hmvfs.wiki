@@ -2,30 +2,19 @@
 
 If you are a new Ph.D. or master student in DDST who wants to follow our ongoing project DPFS, I suggest you follow the steps below:
 
-1. [Linux Kernel Architecture](#linux-kernel-architecture)
+1. [Persistent memory](#persistent-memory)
 
-2. [Persistent memory](#persistent-memory)
+2. [Basic concepts of persistent memory based file systems](#basic-concepts-of-persistent-memory-based-file-systems)
 
-3. [Basic concepts of persistent memory based file systems](#basic-concepts-of-persistent-memory-based-file-systems)
+3. [Persistent memory based file systems](#persistent-memory-based-file-systems)
 
-4. [Persistent memory based file systems](#persistent-memory-based-file-systems)
+4. [Basic concepts of distributed persistent memory based file systems](#basic-concepts-of-distributed-persistent-memory-based-file-systems)
 
-5. [Basic concepts of distributed persistent memory based file systems](#basic-concepts-of-distributed-persistent-memory-based-file-systems)
+5. [Distributed persistent memory based file systems](#distributed-persistent-memory-based-file-systems)
 
-6. [Distributed persistent memory based file systems](#distributed-persistent-memory-based-file-systems)
+6. [Coding](#coding)
 
-7. [Coding](#coding)
-
-## Linux Kernel Architecture
-
-[《深入Linux内核架构》](https://item.jd.com/10064468.html)
-(a.k.a. _The big red book_)
-
-Read Chapter 1, 2, 3, 8 and 9.
-
-Goal: Understand the basic concepts of Linux and file systems
-
-_Estimated Reading Time: 1 month_
+7. [Linux Kernel Architecture](#linux-kernel-architecture)
 
 ## Persistent memory
 
@@ -155,3 +144,14 @@ _Estimated Reading Time: 5 weeks_
 ## Coding
 
 Contact me when you finish the above tasks.
+
+## Linux Kernel Architecture
+
+[《深入Linux内核架构》](https://item.jd.com/10064468.html)
+(a.k.a. _The big red book_)
+
+Read Chapter 1, 2, 3, 8 and 9.
+
+Goal: Understand the basic concepts of Linux and file systems
+
+_Estimated Reading Time: 1 month_
