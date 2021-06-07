@@ -73,7 +73,9 @@ Read the following papers on persistent memory trees
 |[wB+-Tree](http://dl.acm.org/doi/10.14778/2752939.2752947)|VLDB|2015|
 |[WORT](https://www.usenix.org/conference/fast17/technical-sessions/presentation/lee)|FAST|2017|
 |[FAST&FAIR](https://www.usenix.org/conference/fast18/presentation/hwang)|FAST|2018|
+|[LB+-Tree](http://www.vldb.org/pvldb/vol13/p1078-liu.pdf)|VLDB|2020|
 |[uTree](https://dl.acm.org/doi/pdf/10.14778/3407790.3407850)|VLDB|2020|
+
 
 _Some of these papers come with online video or slides that can help you comprehend their ideas. I strongly advise you to google each paper's title because they will definitely make your life easier._
 
