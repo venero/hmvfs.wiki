@@ -71,6 +71,7 @@ Read the following papers on persistent memory trees
 |[CDDS](https://www.usenix.org/conference/fast11/consistent-and-durable-data-structures-non-volatile-byte-addressable-memory)|FAST|2011|
 |[NV-Tree](https://www.usenix.org/conference/fast15/technical-sessions/presentation/yang)|FAST|2015|
 |[wB+-Tree](http://dl.acm.org/doi/10.14778/2752939.2752947)|VLDB|2015|
+|[FPTree](https://dl.acm.org/doi/pdf/10.1145/2882903.2915251)|SIGMOD|2016|
 |[WORT](https://www.usenix.org/conference/fast17/technical-sessions/presentation/lee)|FAST|2017|
 |[FAST&FAIR](https://www.usenix.org/conference/fast18/presentation/hwang)|FAST|2018|
 |[BzTree](https://dl.acm.org/doi/pdf/10.1145/3164135.3164147)|VLDB|2018|
