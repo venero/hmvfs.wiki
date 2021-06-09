@@ -64,6 +64,7 @@ Read the following papers on persistent memory systems
 |[Heapo](https://dl.acm.org/doi/abs/10.1145/2629619)|TOS|2014|
 |[Mojim](https://dl.acm.org/doi/abs/10.1145/2694344.2694370)|ASPLOS|2015|
 
+## Persistent indexes
 Read the following papers on persistent memory trees
 
 |Name|Publication|Year|
