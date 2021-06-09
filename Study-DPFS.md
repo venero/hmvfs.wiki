@@ -64,6 +64,12 @@ Read the following papers on persistent memory systems
 |[Heapo](https://dl.acm.org/doi/abs/10.1145/2629619)|TOS|2014|
 |[Mojim](https://dl.acm.org/doi/abs/10.1145/2694344.2694370)|ASPLOS|2015|
 
+_Some of these papers come with online video or slides that can help you comprehend their ideas. I strongly advise you to google each paper's title because they will definitely make your life easier._
+
+Goal: Understand their ideas, contributions, and design.
+
+_Estimated Reading Time: 2 weeks_
+
 ## Persistent indexes
 Read the following papers on persistent memory trees
 
@@ -84,7 +90,7 @@ _Some of these papers come with online video or slides that can help you compreh
 
 Goal: Understand their ideas, contributions, and design.
 
-_Estimated Reading Time: 5 weeks_
+_Estimated Reading Time: 4 weeks_
 
 ## Persistent memory based file systems
 
